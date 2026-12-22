@@ -1,4 +1,4 @@
-# Nikitesh & Shivani — Wedding Invitation
+# Shivani & Nikitesh — Wedding Invitation
 
 A mobile-first, single-page wedding invitation. Plain HTML, CSS and JavaScript — no build step.
 
